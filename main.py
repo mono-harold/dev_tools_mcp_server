@@ -1,5 +1,6 @@
 import logging
 from mcd_mcp_db import mcp
+import mcd_mcp_table_create
 
 import sys
 
